@@ -1,0 +1,15 @@
+{
+  "name": "dj-kesh-whatsapp-bot",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dj Kesh WhatsApp bot with pairing-code login, auto-reply, stickers and authorized direct-media downloads.",
+  "engines": {"node": ">=20"},
+  "scripts": {"start": "node src/index.js", "dev": "node --watch src/index.js"},
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "dotenv": "^16.4.7",
+    "ffmpeg-static": "^5.2.0",
+    "pino": "^9.6.0"
+  }
+}
